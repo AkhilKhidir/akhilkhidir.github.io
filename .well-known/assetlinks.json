@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.akhilkhidir.twa",
+      "sha256_cert_fingerprints": [
+        "A9:C8:E4:C4:DA:82:DC:D2:B6:D9:25:FE:5E:12:95:98:27:9E:59:2C:45:2F:8E:0C:6F:AB:6B:D3:97:6D:7C:59"
+      ]
+    }
+  }
+]
